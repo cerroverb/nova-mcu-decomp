@@ -1,0 +1,5 @@
+# name key-address (Thumb bit clear), corrections to align.txt
+joystick_process 08004eb0
+data_reset_all 08003f48
+data_filter_adc0 08003e68
+data_filter_adc1 08003ed8

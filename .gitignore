@@ -1,0 +1,12 @@
+.claude/
+WORKLOG.md
+*.bin
+*.axf
+*.map
+build/obj/
+__pycache__/
+audit/
+build/key-functions.txt
+build/names-all.txt
+tools/NOVA-*.txt
+tools/INSTALL-ROOT*.txt
