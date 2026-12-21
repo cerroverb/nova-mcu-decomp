@@ -13,4 +13,4 @@ The firmware image is not included. See `VENDOR-FILES.md` for where to get it an
 
 The Nova runs the same vendor firmware as the AYN Odin 3, so the decompile started from the Odin 3 one.
 
-MIT for my own code in `build/` and `tools/`. The GD32E23x library and startup file keep their BSD-3-Clause headers. The decompiled firmware code reproduces the vendor's program and is not licensed by me.
+GPL-3.0-or-later for my own code in `build/` and `tools/`. The GD32E23x library and startup file keep their BSD-3-Clause headers. The decompiled firmware code reproduces the vendor's program and is not licensed by me.
